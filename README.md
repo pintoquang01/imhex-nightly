@@ -62,3 +62,4 @@ Adopt the pattern language from day one instead of scrolling bytes. Write even a
 Imhex Nightly is an open source project; ImHex and related marks belong to their respective maintainers. Builds and behavior vary between nightlies. This page is an independent write-up and is not affiliated with the project.
 
 <!-- m:77c96ee993 -->
+
